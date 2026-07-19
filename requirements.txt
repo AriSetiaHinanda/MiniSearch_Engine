@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+PySastrawi
+sentence-transformers
+torch
